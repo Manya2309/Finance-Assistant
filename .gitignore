@@ -1,0 +1,19 @@
+# Node
+frontend/node_modules/
+
+# Python
+backend/venv/
+venv/
+**/__pycache__/
+*.pyc
+
+# Logs
+backend/backend.log
+*.log
+
+# Build
+frontend/build/
+
+# Env
+backend/.env
+.env
